@@ -1,14 +1,14 @@
 {
-  "version": "1.1.2",
-  "zipUrl": "https://github.com/keeie/auto-tax-release/raw/main/auto-tax-1.1.2.zip",
-  "sha256": "2d3a8f48f3f964653e4d2d75d806feb3e3326a2bdfe1269b1529bbb69c3dfda6",
-  "signature": "/vmkK3R4hbQbLWQ1PG1QOytY4+GGGpJOmRgO3zjfxrE+P1jjU431eR6vZTUaAZczyi0dJIS8rS2fqHUgn4ZECg==",
+  "version": "1.1.3",
+  "zipUrl": "https://github.com/keeie/auto-tax-release/raw/main/auto-tax-1.1.3.zip",
+  "sha256": "ea9c709065fef459b0df61aef304a79cb040843cf51eb62a9b53877872fe3ba0",
+  "signature": "2F5YVuQVuKRZ0vc3pS1E4s0Br3mlYjZAIql5f4EV2po6qunuSB80U14gs09Or9VuRFJHjfDcKM6HeeW936QsBg==",
   "launcher": {
-    "version": "1.1.2",
-    "url": "https://github.com/keeie/auto-tax-release/releases/download/v1.1.2/auto-tax.exe",
-    "sha256": "0e7cd12b668e68feb47df522dbf33fd22f4619cb798dc6d8e32ad5b5ece5acb7",
-    "signature": "Q/EFom81EN97Cx27JAWnfGj9MbhAJa2LdRT7AD71x0v5CCJySdpFgeJ3Pyh/tp1KCdEzfGf6TFSphwVdiGY6Dw=="
+    "version": "1.1.3",
+    "url": "https://github.com/keeie/auto-tax-release/releases/download/v1.1.3/auto-tax.exe",
+    "sha256": "bc9ef2a99a7ef0a7d21f440716742a2bdd462de6e4f34debfca904a615557a1f",
+    "signature": "9zHz2YudstdfA/UnUKmNz3EKtu4koEhG/QYqZMi+IOkam6Xc3iFa3hRGYcuLh4sv25vc1fW5Z0LGjNfWdpDeBw=="
   },
-  "notes": "",
-  "releasedAt": "2026-11-25T05:07:30.234Z"
+  "notes": "커밋 7ec39a0: 홈택스 로그인 오류 수정",
+  "releasedAt": "2026-12-13T12:32:10.961Z"
 }
