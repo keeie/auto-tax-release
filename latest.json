@@ -6,9 +6,9 @@
   "launcher": {
     "version": "1.1.5",
     "url": "https://github.com/keeie/auto-tax-release/releases/download/v1.1.5/auto-tax.exe",
-    "sha256": "e91d4eb06c3ada44f97a2cd8dc8c1558ba80f52822b98e5c87e1d5f06533de15",
-    "signature": "C9dxDl/qj0xFIqcPr5pAkkZeho1p6xsooGfXBatL15BHrpFEFiHYRSU4999tytt12G+/jywQSeMCvWBnBMv/Cg=="
+    "sha256": "a9dbead5369211adae68e240e804c130030892ed78f5f5c5673a548e0fb42e10",
+    "signature": "SHy2WX+0ttVMYe2ZSkoVtbQp9WzqfU3Y5+IQdPGDCVnGFrFaFCsqZAFCnaT2IAjNbhUeWKr+6rVv54Q5kUzqDA=="
   },
-  "notes": "커밋 8f8e002: 접속 기기 제한 (이 PC 또는 Tailscale 네트워크만 접속, 그 밖은 403), CLAUDE.md·기능명세서 갱신 (수정자: 사용자)",
-  "releasedAt": "2026-12-25T16:49:06.541Z"
+  "notes": "커밋 8f8e002: 접속 기기 제한 (이 PC 또는 Tailscale 네트워크만 접속, 그 밖은 403), CLAUDE.md·기능명세서 갱신 (수정자: keeie)",
+  "releasedAt": "2026-12-25T16:53:42.212Z"
 }
