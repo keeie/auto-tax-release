@@ -1,14 +1,14 @@
 {
-  "version": "1.1.4",
-  "zipUrl": "https://github.com/keeie/auto-tax-release/raw/main/auto-tax-1.1.4.zip",
-  "sha256": "aee73ddf7768c745c51354461b0b139b34d05539113532e7b4cc2c0c8b235241",
-  "signature": "qzEQS8I1j5PsCeKQG+dCOAq+uacw1TV+j3jmr/mwYeOG3mEhS21mdtPInor81sTlg2oaM5zInDV7k59oZakoCQ==",
+  "version": "1.1.5",
+  "zipUrl": "https://github.com/keeie/auto-tax-release/raw/main/auto-tax-1.1.5.zip",
+  "sha256": "38f86c69d55d67736566d6f1be8d2836c38f1f296d93c775f5206d1226403b18",
+  "signature": "RNGMLAORa6zpM9xUnscUSP6mJxJwb2ri65ZhIB27QGMswQSJR8n9o0GX16Bbc/l20UZ8x8XPSjuyQlSXHU3mAw==",
   "launcher": {
-    "version": "1.1.4",
-    "url": "https://github.com/keeie/auto-tax-release/releases/download/v1.1.4/auto-tax.exe",
-    "sha256": "00a5edb7a6499af29e88a6df683425cd0abc5732f1aa5768c392d65330fea2c8",
-    "signature": "3eivPadQQA+Jc8NeRlA0Lq6/U0pM5yy0d7IGa2KsS5H1Yr80jvEt1KtLt6Onzn/hh21Zkr+9XHgnNA1tP4KwDQ=="
+    "version": "1.1.5",
+    "url": "https://github.com/keeie/auto-tax-release/releases/download/v1.1.5/auto-tax.exe",
+    "sha256": "e91d4eb06c3ada44f97a2cd8dc8c1558ba80f52822b98e5c87e1d5f06533de15",
+    "signature": "C9dxDl/qj0xFIqcPr5pAkkZeho1p6xsooGfXBatL15BHrpFEFiHYRSU4999tytt12G+/jywQSeMCvWBnBMv/Cg=="
   },
-  "notes": "커밋 542d367: 카카오메일 수집 추가 (IMAP 접속, 앱 비밀번호, 메일함 기본 INBOX); 발전소 메일 플랫폼에 카카오메일 선택 추가 (수정자: 사용자)",
-  "releasedAt": "2026-12-21T08:17:38.330Z"
+  "notes": "커밋 8f8e002: 접속 기기 제한 (이 PC 또는 Tailscale 네트워크만 접속, 그 밖은 403), CLAUDE.md·기능명세서 갱신 (수정자: 사용자)",
+  "releasedAt": "2026-12-25T16:49:06.541Z"
 }
